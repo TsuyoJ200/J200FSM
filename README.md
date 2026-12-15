@@ -31,6 +31,24 @@ The app automatically downloads and installs all six manuals. There is no need t
 - 15 GB of available disk space
 - Internet connection for initial setup only
 
+### macOS Security Warning
+
+J200FSM is an independently developed application and has not been notarized by Apple. As a result, macOS may display a security warning when opening the app for the first time.
+
+If you downloaded J200FSM from this repository and trust the application, follow these steps:
+
+1. Open J200FSM from your Applications folder.
+2. Dismiss the security warning by clicking **Done**.
+3. Open **System Settings**.
+4. Navigate to **Privacy & Security**.
+5. Scroll down to the **Security** section.
+6. Find the message stating that J200FSM was blocked.
+7. Click **Open Anyway**.
+8. Enter your password or use Touch ID if prompted.
+9. Click **Open** to confirm.
+
+You should only need to do this once. This creates an exception specifically for J200FSM, leaving your Mac's other security protections enabled.
+
 ## Bug reports
 
 If you encounter any issues, please [open an issue](https://github.com/TsuyoJ200/J200FSM/issues) and include a brief description and a screenshot if possible.
