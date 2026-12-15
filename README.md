@@ -1,4 +1,4 @@
-# J200FSM
+# J200FSM v1.1.1
 
 A native macOS application for browsing 200 Series factory service manuals offline.
 
