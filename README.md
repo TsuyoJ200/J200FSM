@@ -1,6 +1,6 @@
 # J200FSM
 
-A native macOS application for browsing Toyota Land Cruiser 200 Series factory service manuals offline.
+A native macOS application for browsing 200 Series factory service manuals offline.
 
 Six publications covering 2007–2021 models, all in one convenient app.
 
