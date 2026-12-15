@@ -34,3 +34,17 @@ The app automatically downloads and installs all six manuals. There is no need t
 ## Bug reports
 
 If you encounter any issues, please [open an issue](https://github.com/TsuyoJ200/J200FSM/issues) and include a brief description and a screenshot if possible.
+
+## License and Disclaimer
+
+The J200FSM application source code is licensed under the
+[MIT License](LICENSE).
+
+This license does not extend to Toyota factory service manuals,
+technical documentation, illustrations, trademarks, logos or
+other third-party materials. All such materials remain the
+property of their respective rights holders.
+
+J200FSM is an independent project and is
+not affiliated with, sponsored by or endorsed by Toyota
+Motor Corporation.
