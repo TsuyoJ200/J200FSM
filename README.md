@@ -53,6 +53,17 @@ You should only need to do this once. This creates an exception specifically for
 
 If you encounter any issues, please [open an issue](https://github.com/TsuyoJ200/J200FSM/issues) and include a brief description and a screenshot if possible.
 
+## Manual Sources
+
+The original factory service manuals were sourced from the
+[Toyota Manuals archive](https://toyotamanuals.gitlab.io/toyotamanuals/).
+
+J200FSM brings these publications together in a native macOS
+application, with local storage, offline access, bookmarks,
+tabbed browsing and printing capabilities.
+
+No Toyota TIS subscription or account is required.
+
 ## License and Disclaimer
 
 The J200FSM application source code is licensed under the
